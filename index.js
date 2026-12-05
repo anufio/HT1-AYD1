@@ -13,8 +13,8 @@ const server = http.createServer((req, res) => {
 
         const respuesta = {
             nombre: "Ana Nufio",
-            cancion_favorita: "Strawberry Fields Forever - The Beatles",
-            version: "1.0.0"
+            album_favorito: "Amy Winehouse - Frank ",
+            version: "1.0.1"
         };
 
         res.end(JSON.stringify(respuesta, null, 2));
@@ -32,8 +32,10 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
+
     console.log("API REST - AYD1");
-    console.log("Version: 1.0.0");
+    console.log("Version: 1.0.1");
     console.log("Servidor ejecutandose correctamente");
     console.log(`URL: http://localhost:${PORT}/api/favorito`);
+
 });
